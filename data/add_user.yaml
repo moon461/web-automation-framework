@@ -1,0 +1,18 @@
+# 格式：- 代表列表项，冒号后面是具体的值
+- username: "test_user_001"
+  nickname: "小王"
+  phone: "13800000001"
+  password: "password123"
+  expect_msg: "操作成功"
+
+- username: "test_user_002"
+  nickname: "小张"
+  phone: "13800000002"
+  password: "password123"
+  expect_msg: "操作成功"
+
+- username: "test_user_003"
+  nickname: "旺仔"
+  phone: "13800000003"
+  password: "password123"
+  expect_msg: "操作成功"

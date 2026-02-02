@@ -1,0 +1,11 @@
+- case_name: "成功获取用户列表"
+  url: "/dev-api/system/user/list"
+  method: "GET"
+  params:
+    pageNum: 1
+    pageSize: 10
+  expect:
+    code: 200
+    msg: "查询成功"
+
+
